@@ -50,7 +50,7 @@ flowchart TD
 
 ## 🧩 Key Subsystems
 
-### 1. 📱 Samanvay Mobile Responder App (`/lib`)
+### 1. 📱 One Roof Mobile Responder App (`/lib`)
 *Built with Flutter, Dart, and Wi-Fi Direct Mesh Protocols.*
 * **Offline-First P2P Sync**: Custom multi-hop store-and-forward sync protocol (`flutter_p2p_connection`, `crypto`, `image`) enabling report and status propagation without active cellular towers.
 * **Rapid Incident Triage (P0–P3)**: One-tap creation of emergency reports (trapped casualties, fire, landslides, medical crises, road blockages).
