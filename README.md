@@ -23,8 +23,8 @@ In major natural disasters, conventional cellular and internet infrastructure of
 ```mermaid
 flowchart TD
     subgraph GroundZero ["Ground Zero Responders (Offline / P2P Mesh)"]
-        R1["📱 Responder A (Samanvay App)"]
-        R2["📱 Responder B (Samanvay App)"]
+        R1["📱 Responder A (One Roof App)"]
+        R2["📱 Responder B (One Roof App)"]
         R3["📱 Bridge Node (Gateway)"]
         R1 <-->|"Wi-Fi Direct / Local P2P Sync"| R2
         R2 <-->|"Hop Sync"| R3
